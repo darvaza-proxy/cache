@@ -1,6 +1,6 @@
 module darvaza.org/cache
 
-go 1.24.0
+go 1.25.0
 
 require (
 	darvaza.org/core v0.19.1
@@ -9,5 +9,5 @@ require (
 
 require (
 	golang.org/x/net v0.50.0 // indirect
-	golang.org/x/text v0.34.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
